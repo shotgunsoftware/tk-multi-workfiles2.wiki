@@ -15,3 +15,4 @@ Initial pre-release version of the File Manager v2 for QA.  Changes over v1 incl
     - Added ability to navigate to and save in a different Work Area
     - If the file extension in the template is defined with options then those options are presented as a drop-down list to the user
     - Changing the version is now built into the Save-As dialog.
+- Removed Switch Work Area and Version Up dialogs
