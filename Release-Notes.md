@@ -6,12 +6,12 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.7.1
 Initial pre-release version of the File Manager v2 for QA.  Changes over v1 include:
 
-Completely new File-Open dialog:
-- My Tasks & Entity trees for navigating the Work Area.
-- File grid view written using the Qt model-view system to improve performance.
-- Ability to open a file from another Work Area into the current Work Area.
-- Ability to define Custom actions for files/publishes through a new hook
-Enhanced Save-As dialog:
-- Added ability to navigate to and save in a different Work Area
-- If the file extension in the template is defined with options then those options are presented as a drop-down list to the user
-- Changing the version is now built into the Save-As dialog.
+- Completely new File-Open dialog:
+    - My Tasks & Entity trees for navigating the Work Area.
+    - File grid view written using the Qt model-view system to improve performance.
+    - Ability to open a file from another Work Area into the current Work Area.
+    - Ability to define Custom actions for files/publishes through a new hook
+- Enhanced Save-As dialog:
+    - Added ability to navigate to and save in a different Work Area
+    - If the file extension in the template is defined with options then those options are presented as a drop-down list to the user
+    - Changing the version is now built into the Save-As dialog.
