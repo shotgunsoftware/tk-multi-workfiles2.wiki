@@ -9,6 +9,7 @@ New preview release containing numerous fixes and tweaks.
 # v0.7.1
 Initial pre-release version of the File Manager v2 for QA.  Changes over v1 include:
 
+**Details**
 - Completely new File-Open dialog:
     - My Tasks & Entity trees for navigating the Work Area.
     - File grid view written using the Qt model-view system to improve performance.
