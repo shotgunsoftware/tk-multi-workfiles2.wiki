@@ -24,6 +24,13 @@ Some of the things we've changed from the previous file manager include
 - We've added many of the UI elements found in the new **Loader** including search boxes, navigation buttons and breadcrumb controls.  We hope you'll feel right at home in these new UI's :)
 - We've added support for custom actions (these appear in the right-click context menu for a file) which can be set up by implementing your own **custom_actions** hook...
 
+# Backwards Compatibility
+Whilst this new app does have some different settings to the old File Manager app, it does share some of the important ones and this means that the two apps can work together when installed into the same configuration.
+
+In order for the File Manager to be able to open/save files from/to different Work Areas, it needs to be able to find the templates and other settings that are configured for it in different environments to the one it is currently running in.  The new File Manager will first look for it's own settings in the different environment but if it can't find them then it will fall back to the settings for the old File Manager.
+
+This means that you can install the new File Manager into a single environment (alongside the old one) for testing and everything should still work as expected.
+
 ## Feedback
 We'd really love to hear your feedback on this new App.  What do you like? What don't you like? And what would you like to see improved or added?
 
