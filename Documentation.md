@@ -1,4 +1,4 @@
-Welcome to the preview release of our new File Manager app.  This app provides a lot of the functionality of the previous File Manager but also improves it in a number of ways following the feedback we've received from you, our clients.
+Welcome to the preview release of our new File Manager app.  This app provides a lot of the functionality of the previous File Manager but also improves it in a number of ways following the feedback we've received from you.
 
 ## Preview Release
 Before diving in, please be aware that this is a preview release and as such we don't recommend using it in production just yet!  It's likely that there will be bugs and just in case they are of the more serious variety (the sort that cause crashes!) we'd prefer you to play it safe.
