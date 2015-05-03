@@ -16,6 +16,7 @@ Additionally, the app is still going through internal QA and testing so you may 
 
 ## New Features
 Some of the things we've changed from the previous file manager include
+
 - We've removed the **Change Work Area** dialog as it was a clunky work-flow and also became very slow to use when a project has a significant number of Assets, Shots or Tasks.
     - Instead, when opening and saving work, it is now possible to navigate to a different Work Area using the **My Tasks** list and configurable **Entity Trees** on the left of the main UI.
     - Using this new navigation, it's possible to Open a file into your current Work Area (from another Work Area) and also Save directly into a different Work Area.
