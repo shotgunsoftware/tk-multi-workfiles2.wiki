@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.8
+Removed some debug code that was causing odd behaviour
+
 # v0.7.7
 New preview release containing fixes and tweaks.
 
