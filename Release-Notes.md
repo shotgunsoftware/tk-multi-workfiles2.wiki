@@ -3,6 +3,19 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.9
+Various fixes, code tidy-up and updated to use the latest version of the shotgunutils framework
+
+*Details*
+
+- Folder icon is now used correctly for non-file child items in the list view
+- Double-clicking in the list view is now only recognised for the left mouse button
+- Fixed issue where file modified/publish times between 12-1pm were being displayed as being between 0-1am (they were still sorted correctly though)
+- Added tooltip for files that provides more information including the publish description
+- Fix to allow the project to be specified in the entity tree for Hiero/Project based workflows
+- Updated My Tasks model so that thumbnails are loaded in background threads (using the new features from the latest tk-framework-shotgunutils)
+- Lots of code tidy-up and miscellaneous fixes
+
 # v0.7.8
 Removed some debug code that was causing odd behaviour
 
