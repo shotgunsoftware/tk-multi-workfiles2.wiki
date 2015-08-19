@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.11
+Fixed issue where no files are found if the current user isn't known
+
 # v0.7.10
 Bug fixes
 
