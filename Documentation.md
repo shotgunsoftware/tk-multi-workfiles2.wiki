@@ -8,7 +8,6 @@ Before diving in, please be aware that this is a preview release and as such we 
 ## Known Issues
 There are currently a few use-cases that aren't fully supported by this app yet.  We do intend to add support for them in the near future so if you are affected by any of these then please let us know and we'll make sure we contact you when support is added.
 
-- **User Sandboxes** - The app currently doesn't support User Sandboxes (e.g. where you have a `{user}` key in your work template).
 - **3ds Max Support** - There is currently a known rendering issue that causes the main file listing to be empty/blank when run in 3ds Max.
 - **Perforce/Versionless files** - The app is still to go through testing with the Perforce workflow so it is very likely that it won't work.
 
