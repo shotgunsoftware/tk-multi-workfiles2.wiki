@@ -4,8 +4,6 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.7.12
-**2015-Oct-19**
-
 Removed the grid and list view buttons since only grid view is implemented.
 
 *Details:*
