@@ -8,7 +8,7 @@ Save As no longer overwrites previous versions.
 
 *Details:*
 
-Clicking on the Save button before file scanning was completed would sometime overwrite a previous version due to a race condition.
+Clicking on the Save button before file scanning was completed would sometimes overwrite a previous version.
 
 # v0.7.13
 Removed the grid and list view buttons since only grid view is implemented.
