@@ -10,6 +10,7 @@ There are currently a few use-cases that aren't fully supported by this app yet.
 
 - **3ds Max Support** - There is currently a known rendering issue that causes the main file listing to be empty/blank when run in 3ds Max.
 - **Perforce/Versionless files** - The app is still to go through testing with the Perforce workflow so it is very likely that it won't work.
+- **Hang ups** - Sometimes the app will hang in Maya. This generally happens when the dialog is about to be dismissed. Maya needs to be killed and restarted. 
 
 Additionally, the app is still going through internal QA and testing so you may encounter problems with other DCC's that we haven't found yet!
 
