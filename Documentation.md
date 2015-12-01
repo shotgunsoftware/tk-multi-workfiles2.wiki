@@ -10,7 +10,7 @@ There are currently a few use-cases that aren't fully supported by this app yet.
 
 - **3ds Max Support** - There is currently a known rendering issue that causes the main file listing to be empty/blank when run in 3ds Max.
 - **Perforce/Versionless files** - The app is still to go through testing with the Perforce workflow so it is very likely that it won't work.
-- **Hang ups** - Sometimes the app will hang in Maya. This generally happens when the dialog is about to be dismissed. Maya needs to be killed and restarted. 
+- **Hang ups** - Sometimes the app will hang in Maya. This generally happens when the dialog is about to be dismissed. Maya needs to be killed and restarted. We've updated the Core API (v0.16.35) and the Maya engine (v0.5.4) to fix these issues, but it appears there are still rare occurrences where this might happen. Don't hesitate to contact support@shotgunsoftware.com if you encounter this issue.
 
 Additionally, the app is still going through internal QA and testing so you may encounter problems with other DCC's that we haven't found yet!
 
@@ -37,4 +37,4 @@ This means that you can install the new File Manager into a single environment (
 ## Feedback
 We'd really love to hear your feedback on this new App.  What do you like? What don't you like? And what would you like to see improved or added?
 
-Please send any feedback or suggestions you have to <toolkitsupport@shotgunsoftware.com> - it will be very gratefully received!
+Please send any feedback or suggestions you have to <support@shotgunsoftware.com> - it will be very gratefully received!
