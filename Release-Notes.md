@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.17
+**2016-Jan-04**
+
+Added previous versions sub-menus to the list of right click actions on versions.
+
+*Details:*
+
+Each sub-menu entry displays the list of actions that would be displayed if you had right-clicked on that specific version in All Versions mode.
+
+
 # v0.7.16
 **2015-Dec-09**
 
@@ -80,6 +90,8 @@ Initial pre-release version of the File Manager v2 for QA.  Changes over v1 incl
     - If the file extension in the template is defined with options then those options are presented as a drop-down list to the user
     - Changing the version is now built into the Save-As dialog.
 - Removed Switch Work Area and Version Up dialogs
+
+
 
 
 
