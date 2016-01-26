@@ -8,9 +8,9 @@ Before diving in, please be aware that this is a preview release and as such we 
 ## Known Issues
 There are currently a few use-cases that aren't fully supported by this app yet.  We do intend to add support for them in the near future so if you are affected by any of these then please let us know and we'll make sure we contact you when support is added.
 
-- **3ds Max Support** - There is currently a known rendering issue that causes the main file listing to be empty/blank when run in 3ds Max.
+- **3ds Max and Motionbuilder Support** - File performance is slower in these DCCs under Windows compared to Maya.
 - **Perforce/Versionless files** - The app is still to go through testing with the Perforce workflow so it is very likely that it won't work.
-- **Hang ups** - Sometimes the app will hang in Maya. This generally happens when the dialog is about to be dismissed. Maya needs to be killed and restarted. We've updated the Core API (v0.16.35) and the Maya engine (v0.5.4) to fix these issues, but it appears there are still rare occurrences where this might happen. Don't hesitate to contact support@shotgunsoftware.com if you encounter this issue.
+- **Crashes** - Sometimes the app crash Nuke (version 6+ on Mac and Windows). We're hard at work fixing this issue.
 
 Additionally, the app is still going through internal QA and testing so you may encounter problems with other DCC's that we haven't found yet!
 
