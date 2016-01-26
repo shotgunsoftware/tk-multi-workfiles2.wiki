@@ -27,7 +27,27 @@ Some of the things we've changed from the previous file manager include
 - We've added many of the UI elements found in the new **Loader** including search boxes, navigation buttons and breadcrumb controls.  We hope you'll feel right at home in these new UI's :)
 - We've added support for custom actions (these appear in the right-click context menu for a file) which can be set up by implementing your own **custom_actions** hook...
 
-# Backwards Compatibility
+## Installing the app
+In order to install the app into a given environment, use the following command:
+
+`tank install_app <environment-file> <engine-name> tk-multi-workfiles2`.
+
+For example, adding the application for use with assets in Maya, you would have to run the following commands:
+
+```
+tank install_app project tk-maya tk-multi-workfiles2
+tank install_app asset tk-maya tk-multi-workfiles2
+tank install_app asset_step tk-maya tk-multi-workfiles2
+```
+
+and then configure the templates for each environment just like you would have done for the original workfiles application.
+
+We strongly recommend also updating [tk-framework-shotgunutils](https://github.com/shotgunsoftware/tk-framework-shotgunutils) and [tk-framework-qtwidgets](https://github.com/shotgunsoftware/tk-framework-qtwidgets). You can do so by running the following commands:
+`tank updates ALL ALL tk-framework-shotgunutils`
+and
+`tank updates ALL ALL tk-framework-qtwidgets`.
+
+## Backwards Compatibility
 Whilst this new app does have some different settings to the old File Manager app, it does share some of the important ones and this means that the two apps can work together when installed into the same configuration.
 
 In order for the File Manager to be able to open/save files from/to different Work Areas, it needs to be able to find the templates and other settings that are configured for it in different environments to the one it is currently running in.  The new File Manager will first look for it's own settings in the different environment but if it can't find them then it will fall back to the settings for the old File Manager.
