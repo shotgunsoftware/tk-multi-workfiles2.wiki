@@ -8,9 +8,10 @@ Before diving in, please be aware that this is a preview release and as such we 
 ## Known Issues
 There are currently a few use-cases that aren't fully supported by this app yet.  We do intend to add support for them in the near future so if you are affected by any of these then please let us know and we'll make sure we contact you when support is added.
 
-- **3ds Max and Motionbuilder Support** - File performance is slower in these DCCs under Windows compared to Maya.
+- **3ds Max and Motionbuilder Support** - File performance is slower in these DCCs under Windows compared to Maya and Nuke.
 - **Perforce/Versionless files** - The app is still to go through testing with the Perforce workflow so it is very likely that it won't work.
-- **Crashes** - Sometimes the app crash Nuke (version 6+ on Mac and Windows). We're hard at work fixing this issue.
+- **Nuke Studio** - Nuke Studio is not supported yet.
+- **Hiero** - Hiero 1.8.2 is supported, but not 9.0vX.
 
 Additionally, the app is still going through internal QA and testing so you may encounter problems with other DCC's that we haven't found yet!
 
