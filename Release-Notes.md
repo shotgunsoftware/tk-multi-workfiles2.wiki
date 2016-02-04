@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.22
+**2016-Feb-04**
+
+Entity tree views do not display entity type names anymore.
+
+*Details:*
+
+In order to reduce the noise and accommodate longer entity names in the entity tree, they will not prefix their name with their type anymore. The type will now be displayed in a tooltip.
+
+
 # v0.7.21
 **2016-Feb-02**
 
@@ -110,6 +120,8 @@ Initial pre-release version of the File Manager v2 for QA.  Changes over v1 incl
     - If the file extension in the template is defined with options then those options are presented as a drop-down list to the user
     - Changing the version is now built into the Save-As dialog.
 - Removed Switch Work Area and Version Up dialogs
+
+
 
 
 
