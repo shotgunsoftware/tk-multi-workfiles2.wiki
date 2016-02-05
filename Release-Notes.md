@@ -13,16 +13,6 @@ Task creation is now delegated to a hook.
 The hook is responsible for validating and then creating the task in Shotgun in the create_new_task method. A developper can optionally provide a QValidator for the task name field through the create_task_name_validator.
 
 
-# v0.7.23
-**2016-Feb-05**
-
-Task creation is now delegated to a hook.
-
-*Details:*
-
-The hook is responsible for validating and then creating the task in Shotgun in the create_new_task method. A developper can optionally provide a QValidator for the task name field through the create_task_name_validator.
-
-
 # v0.7.22
 **2016-Feb-04**
 
