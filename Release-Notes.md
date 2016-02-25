@@ -3,6 +3,19 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.28
+**2016-Feb-25**
+
+Fixes issues when an engine is configured multiple times in the same environment.
+
+*Details:*
+
+The new behaviour is as follows:
+1. When looking for settings in another environment, the app will always look for application settings in the same engine instead name. This avoids cross talk between engine instances, e.g. tk-nuke vs tk-nukestudio in the default config.
+2. If there is only one set of application settings for the app, it will be used automatically, regardless of the application instance name.
+3. If there is more than one set of application settings, only the one with the same application instance name will be used. If none matches, no settings will be used and a warning will be logged to the console.
+
+
 # v0.7.27
 **2016-Feb-19**
 
@@ -145,6 +158,8 @@ Initial pre-release version of the File Manager v2 for QA.  Changes over v1 incl
     - If the file extension in the template is defined with options then those options are presented as a drop-down list to the user
     - Changing the version is now built into the Save-As dialog.
 - Removed Switch Work Area and Version Up dialogs
+
+
 
 
 
