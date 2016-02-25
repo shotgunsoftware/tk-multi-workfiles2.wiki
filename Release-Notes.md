@@ -11,8 +11,11 @@ Fixes issues when an engine is configured multiple times in the same environment
 *Details:*
 
 The new behaviour is as follows:
-1. When looking for settings in another environment, the app will always look for application settings in the same engine instead name. This avoids cross talk between engine instances, e.g. tk-nuke vs tk-nukestudio in the default config.
+
+1. When looking for settings in another environment, the application will always look for application settings in the same engine instance name. This avoids cross talk between engine instances, e.g. tk-nuke vs tk-nukestudio in the default config.
+
 2. If there is only one set of application settings for the app, it will be used automatically, regardless of the application instance name.
+
 3. If there is more than one set of application settings, only the one with the same application instance name will be used. If none matches, no settings will be used and a warning will be logged to the console.
 
 
