@@ -8,6 +8,11 @@ questions about a particular release, don't hesitate to contact our support team
 
 Fixed an issue when switching context.
 
+# v0.7.29
+**2016-Feb-26**
+
+Fixed an issue when switching context.
+
 # v0.7.28
 **2016-Feb-25**
 
@@ -166,6 +171,8 @@ Initial pre-release version of the File Manager v2 for QA.  Changes over v1 incl
     - If the file extension in the template is defined with options then those options are presented as a drop-down list to the user
     - Changing the version is now built into the Save-As dialog.
 - Removed Switch Work Area and Version Up dialogs
+
+
 
 
 
