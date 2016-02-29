@@ -10,8 +10,6 @@ There are currently a few use-cases that aren't fully supported by this app yet.
 
 - **3ds Max and Motionbuilder Support** - File performance is slower in these DCCs under Windows compared to Maya and Nuke.
 - **Perforce/Versionless files** - The app is still to go through testing with the Perforce workflow so it is very likely that it won't work.
-- **Nuke Studio** - Nuke Studio is not supported yet.
-- **Hiero** - Hiero 9 is not supported yet.
 
 Additionally, the app is still going through internal QA and testing so you may encounter problems with other DCC's that we haven't found yet!
 
