@@ -44,6 +44,10 @@ Entities is an array of settings to configure each tab. Each tab can be configur
 - `filters` is a list of filters that will trim the number of results returned from Shotgun. The results are always filtered by project regardless of this setting. In the above scenario, we are splitting tasks into two tabs, one for shots and one for asset. This is done via the `filters` setting. It uses the standard [Shotgun query syntax](https://github.com/shotgunsoftware/python-api/wiki/Reference%3A-Filter-Syntax).
 - `hierarchy` is a list of fields from the entity specified in the `entity_type` setting. It will be used to create the hierarchical view. In the `Shots` tab for example, we will end up with a list of sequences (Task.`entity.Shot.sg_sequence`) at the root of the view. Opening a sequence will reveal a list of shots (task.`entity`). Opening a shot will reveal a list of steps (task.`step`) and clicking on the step will reveal the tasks (task.`content`). There is no limit to how deep the hierarchy can be.
 
+### Opening the File Open dialog automatically when Toolkit is initialized
+
+Setting `launch_at_startup` to `true` will open the 'File Open' dialog after Toolkit is initialized.
+
 ## Known Issues
 There are currently a few use-cases that aren't fully supported by this app yet.  We do intend to add support for them in the near future so if you are affected by any of these then please let us know and we'll make sure we contact you when support is added.
 
