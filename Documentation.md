@@ -1,9 +1,3 @@
-<center>
-<img src='images/dialogs.png' class='drop-shadow'> 
-</center>
-
-The workfiles application is the main tool you will be using to create, open and save scene files in your content creation application. It consists of two dialogs, the "File Open" and the "File Save" dialog. With these, you will be able to see which tasks are assigned to you, all the working scene files for that an entity and the files that have been published for it.
-
 ## File Open dialog
 
 ### Navigating Shotgun Data
