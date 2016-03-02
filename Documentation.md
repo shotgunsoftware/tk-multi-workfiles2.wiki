@@ -6,7 +6,7 @@ The workfiles application is the main tool you will be using to create, open and
 
 ## File Open dialog
 
-### Finding tasks
+### Navigating Shotgun Data
 
 <center>
 <img src='images/tasks.png' class='drop-shadow'> 
@@ -14,7 +14,9 @@ The workfiles application is the main tool you will be using to create, open and
 
 The main dialog is split in two halves. On the left hand side, there is a series of tabs. The first tab is called "My Tasks" and will display all the tasks that are assigned to the current user. It is very reminiscent of the "My Tasks" page on the Shotgun website.
 
-Alternatively, the user can also browse for tasks using the entities tabs. By default, the workfiles application allows to browse for any tasks associated on shots or assets by looking at the respective tab.
+Alternatively, the user can also browse for a Shotgun entity using the entities tabs. By default, the workfiles application allows to browse for any tasks associated on shots or assets by looking at the respective tab.
+
+The list of entity tabs is entirely configurable through the `entities` settings in the environment files.
 
 ### Finding files
 
@@ -22,7 +24,7 @@ Alternatively, the user can also browse for tasks using the entities tabs. By de
 <img src='images/file_selection.png' class='drop-shadow'> 
 </center>
 
-Regardless of the tab, the browser will show on the right hand-side the working files associated with a task as well as any publishes for it. Working files and publishes can be viewed together or separately using the tabs "All", "Working" and "Publishes".
+Regardless of the tab, the browser will show on the right hand-side the working files and publishes associated with the selection from the left hand-side. Working files and publishes can be viewed together or separately using the tabs "All", "Working" and "Publishes".
 
 ### Accessing previous versions
 
