@@ -14,17 +14,21 @@ For both types of tabs, there is a search box that allows to cut down on the num
 
 Regardless of the tab, the browser will show on the right hand-side the working files associated with a task as well as any publishes for it. Working files and publishes can be viewed together or separately using the tabs "All", "Working" and "Publishes". Again, a search box allows to narrow the list of files shown in the browser.
 
-### User sandboxes
-
-When your pipeline configuration uses user sandboxes, only the files for the current user will be seen by default. If the user wants to see the files from other user's sandboxes, a button at the top will allow to pick which sandboxes to show files from.
-
 ### Accessing previous versions
 
 There are two ways to access previous versions. First, the user can click on the "All versions" box at the top of the browser, which will uncollapse the versions and list them all individually in the browser. Another option is to right-click on a file, which will allow you to access the last 10 versions.
 
+### User sandboxes
+
+When your pipeline configuration uses user sandboxes, only the files for the current user will be seen by default. If the user wants to see the files from other user's sandboxes, a button at the top will allow to pick which sandboxes to show files from.
+
 ## File Save dialog
 
 By default, the "File Save" dialog allows the user to save a file in the current context. The user will be prompted for a scene name, version number and an optional file extension, if available and the "Save" button will be greyed out. Only once the application has confirmed the next available version number for a scene name will the Save button at the bottom right be enabled.
+
+### Saving in a different context
+
+In order to save a file in a different context, a user can click on the expand button at the top-left of the dialog which will expand the "File Save" dialog and allow to pick another context to save into.
 
 ## Known Issues
 
