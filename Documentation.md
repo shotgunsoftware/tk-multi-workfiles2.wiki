@@ -1,6 +1,6 @@
 ## File Open dialog
 
-### Navigating Shotgun Data
+### Navigating your work areas
 
 <center>
 <img src='images/tasks.png' class='drop-shadow'> 
@@ -10,7 +10,7 @@ The main dialog is split in two halves. On the left hand side, there is a series
 
 Alternatively, the user can also browse for a Shotgun entity using the entities tabs. By default, the workfiles application allows to browse for any tasks associated on shots or assets by looking at the respective tab.
 
-The list of entity tabs is entirely configurable through the `entities` settings in the environment files.
+The set of tabs is entirely configurable through the `entities` settings in the environment files.
 
 ### Finding files
 
@@ -18,7 +18,7 @@ The list of entity tabs is entirely configurable through the `entities` settings
 <img src='images/file_selection.png' class='drop-shadow'> 
 </center>
 
-Regardless of the tab, the browser will show on the right hand-side the working files and publishes associated with the selection from the left hand-side. Working files and publishes can be viewed together or separately using the tabs "All", "Working" and "Publishes".
+On the right hand-side you will see the working files and publishes associated with the selection from the left hand-side. Working files and publishes can be viewed together or separately using the tabs "All", "Working" and "Publishes".
 
 ### Accessing previous versions
 
@@ -34,7 +34,7 @@ There are two ways to access previous versions. First, the user can click on the
 <img src='images/sandboxes.png' class='drop-shadow'> 
 </center>
 
-When your pipeline configuration uses user sandboxes, only the files for the current user will be seen by default. If the user wants to see the files from other user's sandboxes, a button at the top will allow to pick which sandboxes to show files from.
+If your pipeline configuration uses user sandboxes, only the files for the current user will be seen by default. If the user wants to see the files from other user's sandboxes, a button at the top will allow to pick which sandboxes to show files from.
 
 ### Narrowing results
 
