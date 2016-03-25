@@ -3,7 +3,7 @@
 ### Navigating your work areas
 
 <center>
-<img src='images/tasks.png' class='drop-shadow'> 
+<img src='images/tasks.png' class='drop-shadow'>
 </center>
 
 The main dialog is split in two halves. On the left hand side, there is a series of tabs. The first tab is called "My Tasks" and will display all the tasks that are assigned to the current user. It is very reminiscent of the "My Tasks" page on the Shotgun website.
@@ -15,7 +15,7 @@ The set of tabs is entirely configurable through the `entities` settings in the 
 ### Finding files
 
 <center>
-<img src='images/file_selection.png' class='drop-shadow'> 
+<img src='images/file_selection.png' class='drop-shadow'>
 </center>
 
 On the right hand-side you will see the working files and publishes associated with the selection from the left hand-side. Working files and publishes can be viewed together or separately using the tabs "All", "Working" and "Publishes".
@@ -23,7 +23,7 @@ On the right hand-side you will see the working files and publishes associated w
 ### Accessing previous versions
 
 <center>
-<img src='images/previous_versions.png' class='drop-shadow'> 
+<img src='images/previous_versions.png' class='drop-shadow'>
 </center>
 
 There are two ways to access previous versions. First, the user can click on the "All versions" box at the top of the browser, which will uncollapse the versions and list them all individually in the browser. Another option is to right-click on a file, which will allow you to access the last 10 versions.
@@ -31,7 +31,7 @@ There are two ways to access previous versions. First, the user can click on the
 ### User sandboxes
 
 <center>
-<img src='images/sandboxes.png' class='drop-shadow'> 
+<img src='images/sandboxes.png' class='drop-shadow'>
 </center>
 
 If your pipeline configuration uses user sandboxes, only the files for the current user will be seen by default. If the user wants to see the files from other user's sandboxes, a button at the top will allow to pick which sandboxes to show files from.
@@ -39,7 +39,7 @@ If your pipeline configuration uses user sandboxes, only the files for the curre
 ### Narrowing results
 
 <center>
-<img src='images/search.png' class='drop-shadow'> 
+<img src='images/search.png' class='drop-shadow'>
 </center>
 
 You can narrow results in the any of the views by typing text. The search will match any item's name.
@@ -51,10 +51,38 @@ By default, the "File Save" dialog allows the user to save a file in the current
 ### Saving in a different context
 
 <center>
-<img src='images/expanding_save.png' class='drop-shadow'> 
+<img src='images/expanding_save.png' class='drop-shadow'>
 </center>
 
 In order to save a file in a different context, a user can click on the expand button at the top-left of the dialog which will expand the "File Save" dialog and allow to pick another context to save into.
+
+### Adding the file extension dropdown
+
+<center>
+<img src='images/file_save_file_type.png' class='drop-shadow'>
+</center>
+
+With the new file save dialog, it is possible to pick the extension of the file being saved. In order to enable this, you need to tweak your pipeline configuration's `templates.yml` file. First, a token needs to be defined in the token list inside `templates.yml`.
+
+```
+maya_extension:
+    type: str
+    choices:
+        ma: Maya Ascii (.ma)
+        mb: Maya Binary (.mb)
+    default: ma
+    alias: extension
+```
+
+`maya_extension` is the token's name. `choices` is a dictionary of file types that will be displayed in the dropdown. The keys (`ma` and `mb`) are the possible values that this template token can have. The values (`Maya Ascii (.ma)` and `Maya Binary (.mb)`) are UI friendly descriptions that can be used by a Toolkit application. The `alias` is an hint that is required by the workfiles application. It tells the application that this token is an extension and should be displayed in the dropdown widget.
+
+Then, this token can be added to any Maya specific template.
+
+```
+maya_shot_work:
+    definition: '@shot_root/work/maya/{name}.v{version}.{maya_extension}'
+    root_name: 'primary'
+```
 
 ## Known Issues
 
