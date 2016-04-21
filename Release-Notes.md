@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.30
+**2016-Apr-21**
+
+The app will not refresh the task views as often as before.
+
+*Details:*
+
+The app cached data that was not necessary for the task views. Changing that data on the server would cause the task views to be rebuilt uselessly. The app is now only caching the fields that are required for it to function.
+
+
 # v0.7.29
 **2016-Feb-26**
 
@@ -171,6 +181,8 @@ Initial pre-release version of the File Manager v2 for QA.  Changes over v1 incl
     - If the file extension in the template is defined with options then those options are presented as a drop-down list to the user
     - Changing the version is now built into the Save-As dialog.
 - Removed Switch Work Area and Version Up dialogs
+
+
 
 
 
