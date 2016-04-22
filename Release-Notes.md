@@ -18,11 +18,6 @@ The app cached data that was not necessary for the task views. Changing that dat
 
 Fixed an issue when switching context.
 
-# v0.7.29
-**2016-Feb-26**
-
-Fixed an issue when switching context.
-
 # v0.7.28
 **2016-Feb-25**
 
