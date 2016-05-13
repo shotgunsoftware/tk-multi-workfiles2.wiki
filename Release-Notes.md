@@ -8,6 +8,11 @@ questions about a particular release, don't hesitate to contact our support team
 
 The behaviour of the user filtering button is now more consistent.
 
+# v0.7.33
+**2016-May-13**
+
+The behaviour of the user filtering button is now more consistent.
+
 *Details:*
 
 The user filtering button will be visible as soon as user sandboxes are detected in `templates.yml` file, after which the GUI will disable the button if the feature is not available for a given context and will provide informative tooltips.
@@ -191,6 +196,8 @@ Initial pre-release version of the File Manager v2 for QA.  Changes over v1 incl
     - If the file extension in the template is defined with options then those options are presented as a drop-down list to the user
     - Changing the version is now built into the Save-As dialog.
 - Removed Switch Work Area and Version Up dialogs
+
+
 
 
 
