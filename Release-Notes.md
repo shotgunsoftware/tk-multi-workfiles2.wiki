@@ -8,11 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 The behaviour of the user filtering button is now more consistent.
 
-# v0.7.33
-**2016-May-13**
-
-The behaviour of the user filtering button is now more consistent.
-
 *Details:*
 
 The user filtering button will be visible as soon as user sandboxes are detected in `templates.yml` file, after which the GUI will disable the button if the feature is not available for a given context and will provide informative tooltips.
