@@ -10,11 +10,11 @@ Toned down some warnings that seemed like errors when templates were not configu
 
 *Details:*
 
-## Error messages
+### Error messages
 
 It was brought to our attention that the new messages we introduced in v0.7.31 when templates were missing or an app missing form the environment were giving off the impression that these were grave errors that should be fixed in a user's configuration. Therefore, we've introduced messages that are much more neutral in tone, since most of these should have been considered as informational and not issues to fix.
 
-# Missing templates
+### Missing templates
 
 There has been a slight change in behaviour for the application. It used to be that when a template was missing the file tabs would be working, but with only partial results being shown. The new behaviour is such that a missing template will always show a message to the user.
 
