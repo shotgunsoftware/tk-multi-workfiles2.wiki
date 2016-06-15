@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.7.37
 **2016-Jun-15**
 
-Fixes an issue where the application creates the filesystem structure for a given entity using the engine name instead of the engine instance name for the `defer` keyword in the schema.
+The application now uses the engine instance name instead of engine name when creating deferred folders. This may require an update to your project's schema.
 
 *Details:*
 
