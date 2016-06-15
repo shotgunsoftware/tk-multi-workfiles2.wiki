@@ -3,10 +3,20 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.37
+**2016-Jun-15**
+
+Fixes an issue where the application creates the filesystem structure for a given entity using the engine name instead of the engine instance name for the `defer` keyword in the schema.
+
+*Details:*
+
+When using [deferred folder creation](https://github.com/shotgunsoftware/tk-core/wiki/File-System-Configuration#workspaces-and-deferred-folder-creation), the engine instance name will be used instead of the engine name. For example, the engine `tk-nuke` configured under the `tk-nukestudio` section in `asset_step.yml` will use `tk-nukestudio` as the token for comparison when evaluating a deferred folder.
+
+
 # v0.7.36
 **2016-Jun-08**
 
-Fixes an issue where the app sometimes switches context without any user intervention.
+Fixes an issue where the application sometimes switches context without any user intervention.
 
 # v0.7.35
 **2016-May-17**
