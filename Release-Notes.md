@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.39
+**2016-Jun-30**
+
+Uses change_context rather than doing a full engine restart.
+
+*Details:*
+
+This will speed up operations that require a change of context, such as creating a new file via Workfiles2.
+
 # v0.7.38
 **2016-Jun-30**
 
