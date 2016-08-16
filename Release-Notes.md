@@ -10,7 +10,7 @@ Uses change_context rather than doing a full engine restart.
 
 *Details:*
 
-This will speed up operations that require a change of context, such as creating a new file via Workfiles2.
+This will speed up operations that require a change of context, such as creating a new file via Workfiles2. Note that it is advised that tk-multi-publish, tk-nuke-writenode, and tk-nuke-quickdailies also be updated when moving to v0.7.39 of tk-multi-workfiles2.
 
 # v0.7.38
 **2016-Jun-30**
