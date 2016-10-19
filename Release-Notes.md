@@ -10,7 +10,7 @@ Adds support for the alternative Shotgun filter syntax.
 
 *Details:*
 
-The alternative filter syntax can be found [here](http://developer.shotgunsoftware.com/python-api/reference.html#complex-example).
+The alternative filter syntax can be found [here](http://developer.shotgunsoftware.com/python-api/reference.html#complex-filters).
 
 
 # v0.7.40
