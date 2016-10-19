@@ -10,8 +10,7 @@ Fixes an issue with user sandboxes.
 
 *Details:*
 
-Configuring user sandboxes to use a tasks
-
+Configuring user sandboxes to use a task's name in a template instead of step's name would cause the file list to refresh multiple times before settling on a fixed set of files.
 
 # v0.7.39
 **2016-Jun-30**
