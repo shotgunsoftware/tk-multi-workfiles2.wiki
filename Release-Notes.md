@@ -4,9 +4,13 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.7.42
-**2016-Oct-24**
+**2016-Oct-25**
 
-Fixes a compilation error on versions prior to Python 2.7.
+The open operation on a file can now be cancelled and exceptions are better handled during file operations.
+
+*Details:*
+
+If the `execute` method in the `scene_operation_<tk-engine>.py` returns `False` during the `open` operation, the dialog will not be dismissed and the current context won't change.
 
 # v0.7.41
 **2016-Oct-19**
