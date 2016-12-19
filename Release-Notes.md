@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.8.0
+**2016-Dec-19**
+
+Updated to use v5 of the shotgun utils framework with improved data loading performance.
+
 # v0.7.46
 **2016-Nov-28**
 
@@ -279,6 +284,8 @@ Initial pre-release version of the File Manager v2 for QA.  Changes over v1 incl
     - If the file extension in the template is defined with options then those options are presented as a drop-down list to the user
     - Changing the version is now built into the Save-As dialog.
 - Removed Switch Work Area and Version Up dialogs
+
+
 
 
 
