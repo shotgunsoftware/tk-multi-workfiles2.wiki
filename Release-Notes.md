@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.9.2
+**2017-Mar-09**
+
+[minor] No longer disables context changes for Photoshop CC on file load.
+
+*Details:*
+
+The tk-photoshopcc engine now handles this case without the need to explicitly disable the active-document monitoring via the previously-used context manager.
+
 # v0.9.1
 **2017-Feb-09**
 
