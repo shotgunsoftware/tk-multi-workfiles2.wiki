@@ -8,6 +8,20 @@ questions about a particular release, don't hesitate to contact our support team
 
 Improves app usability with large amounts of tasks
 
+*Details:*
+
+- Added an option to disable auto expansion of root level nodes in the tree views. They are now set to be collapsed by default.
+- Tree view search box behaviour changed so that it only performs the search after hitting enter, rather than after every character entered.
+- A tooltip has been added to the search box to inform users they must press enter to complete the search.
+- The My Tasks tab filters can now be configured in the same way the custom tabs can.
+Users can now use the following config option to customise the filters.
+
+```
+my_tasks_filters:
+      - [task_assignees, is, '{context.user}']
+      - [sg_status_list, not_in, [fin,omt]]
+```
+
 # v0.9.4
 **2017-Mar-14**
 
