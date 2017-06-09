@@ -6,7 +6,8 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.9.6
 **2017-Jun-09**
 
-Revert default my tasks tab filter behaviour
+Revert default my tasks tab filter behaviour.
+Now doesn't filter out tasks with `fin` and `omt` statuses by default.
 
 # v0.9.5
 **2017-Jun-08**
@@ -20,6 +21,7 @@ Improves app usability with large amounts of tasks
 - A tooltip has been added to the search box to inform users they must press enter to complete the search.
 - The My Tasks tab filters can now be configured in the same way the custom tabs can.
 Users can now use the following config option to customise the filters.
+Example:
 
 ```
 my_tasks_filters:
