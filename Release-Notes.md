@@ -7,6 +7,11 @@ questions about a particular release, don't hesitate to contact our support team
 
 Modify the widget layout to account for long file names.
 
+*Details:*
+
+- The filename, version are no longer truncated in the file browser if too long. The work file name now displays an ellipsis to indicate that it is longer than it appears to be.
+- The version is now listed on the following line (instead of comma-separated name, v001).
+
 # v0.9.6
 **2017-Jun-09**
 
