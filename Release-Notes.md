@@ -2,6 +2,10 @@ Welcome to the release notes for this App. Below you will find an overview of al
 changes we did for each release. We try to be as detailed as possible and include all 
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
+# v0.9.7
+**2017-Sept-27**
+
+Modify the widget layout to account for long file names.
 
 # v0.9.6
 **2017-Jun-09**
