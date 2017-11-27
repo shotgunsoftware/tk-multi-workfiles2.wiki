@@ -2,6 +2,16 @@ Welcome to the release notes for this App. Below you will find an overview of al
 changes we did for each release. We try to be as detailed as possible and include all 
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
+
+# v0.9.8
+**2017-Nov-27**
+
+Fixes a bug with versioning up work files in user sandboxes.
+
+*Details*
+
+- If the project was setup to use user sandbox work areas, and the user opens a file belonging to a different user's work area, but did not have any files in their own area, then it would fail to work out the next version for the copied file. This is now fixed
+
 # v0.9.7
 **2017-Sept-27**
 
