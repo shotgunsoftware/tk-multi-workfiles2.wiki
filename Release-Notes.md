@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.10.0
+**2017-Dec-22**
+
+Eliminates some noise when opening the app in Photoshop.
+
+*Details:*
+
+Fixes some improper exception handling to prevent some noisy output being sent to the console/logs on launch of the app in Photoshop.
+
 # v0.9.9
 **2017-Dec-06**
 
