@@ -3,6 +3,48 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+
+# v0.11.0
+**2018-Feb-08**
+
+Improved performances: Step filtering for Tasks and deferred queries.
+
+*Details*
+
+It is now possible to reduce the amount of data which is fetched from Shotgun for Tasks by only retrieving Tasks for a given set of pipeline Steps. Step filtering is controlled by a small piece of UI under Entity tabs, is saved 
+in user settings when closing the application, and restored when opening it.
+
+A new `sub_hierarchy` setting is now available to run two steps queries, the second query being deferred until the point fetching children from Shotgun is really needed, typically as the user expand the tree view. This can allow to greatly improve performances by not systematically fetching a huge amount of data from Shotgun when the application is started. It must contain the following keys:
+  - `entity_type`: the target Entity type for the deferred query.
+  - `filters`: some optional filters to use for the deferred query.
+  - `link_field`: the Shotgun field name to use to run the deferred query for a given Entity retrieved from the primary query.
+  - `hierarchy`: A list of Shotgun field names defining the hierarchy to use when showing results from deferred queries in a tree view. Step filtering will be enabled in the UI if a `step` field name is included in this list. 
+
+For example, retrieving Shots grouped by Sequences and deferring Tasks retrieval could be defined with the following settings:
+```
+        - caption: Shots
+          entity_type: Shot
+          filters:
+          hierarchy: [sg_sequence, code]
+          sub_hierarchy:
+            entity_type: Task
+            filters:
+            link_field: entity
+            hierarchy: [step]
+```
+
+From now on, default settings for the application leverage deferred queries for Asset and Shot Tasks.
+
+An additional optional `filter_step_on` is now available when not using deferred queries and retrieving Tasks, allowing to only display in the UI pipeline Steps linked to a particular Entity type. For example, when retrieving Tasks for Assets with classic queries:
+```
+  - caption: Assets Tasks
+    entity_type: Task
+    step_filter_on: Asset
+    filters:
+    - [entity, type_is, Asset]
+    hierarchy: [entity.Asset.sg_asset_type, entity, step, content]
+```
+
 # v0.10.0
 **2017-Dec-22**
 
@@ -371,7 +413,6 @@ Initial pre-release version of the File Manager v2 for QA.  Changes over v1 incl
     - If the file extension in the template is defined with options then those options are presented as a drop-down list to the user
     - Changing the version is now built into the Save-As dialog.
 - Removed Switch Work Area and Version Up dialogs
-
 
 
 
