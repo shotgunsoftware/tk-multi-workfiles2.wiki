@@ -35,7 +35,7 @@ For example, retrieving Shots grouped by Sequences and deferring Tasks retrieval
 
 From now on, default settings for the application leverage deferred queries for Asset and Shot Tasks.
 
-An additional optional `filter_step_on` is now available when not using deferred queries and retrieving Tasks, allowing to only display in the UI pipeline Steps linked to a particular Entity type. For example, when retrieving Tasks for Assets with classic queries:
+An additional optional `step_filter_on` is now available when not using deferred queries and retrieving Tasks, allowing to only display in the UI pipeline Steps linked to a particular Entity type. For example, when retrieving Tasks for Assets with classic queries:
 ```
   - caption: Assets Tasks
     entity_type: Task
@@ -413,7 +413,6 @@ Initial pre-release version of the File Manager v2 for QA.  Changes over v1 incl
     - If the file extension in the template is defined with options then those options are presented as a drop-down list to the user
     - Changing the version is now built into the Save-As dialog.
 - Removed Switch Work Area and Version Up dialogs
-
 
 
 
