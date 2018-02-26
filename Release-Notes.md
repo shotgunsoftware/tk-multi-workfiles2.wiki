@@ -3,6 +3,21 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.11.1
+**2018-Feb-26**
+
+Fixed problems introduced with step filtering or deferred queries.
+
+*Details*
+
+The styling for the "Select all" and "Select none" step filtering buttons has been fixed.
+The list of files is now correctly refreshed when the step filtering is changed.
+The Entity tree expansion is now correctly maintained when the tree is refreshed.
+Some internal problems which could lead to crashes have been fixed.
+Default settings for this app were changed to not introduce compatibility problems when using old configs.
+
+Please note that tk-framework-shotgunutils v5.3.5 or higher is now required for this app.
+
 
 # v0.11.0
 **2018-Feb-08**
