@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.11.2
+**2018-Mar-05**
+
+Fixed step filtering problems and styling in 3ds.
+
+*Details*
+- Fixed a UI refresh problem in 3ds 2016 when the step filters were changed.
+- Fixed "Select all" and "Select none" buttons styling in 3ds 2018.
+- Fixed a problem where part of the current step filtering could be lost depending on the order of the user actions.
+ 
+
 # v0.11.1
 **2018-Feb-26**
 
