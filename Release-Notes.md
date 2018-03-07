@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.11.3
+**2018-Mar-05**
+
+Fixed for some step filtering refresh problems.
+
+*Details*
+
+- In non deferred mode, the entity tree is immediately refreshed when changing the step filtering, if some data was previously cached for this filtering.
+- A spinner widget is now displayed on top of the entity tree view when refreshing data from Shotgun.
+- In deferred mode, the file browser tab now correctly mentions "No Task found" instead of "Retrieving Tasks..." if no Task could be retrieved from Shotgun for the given step filtering.
+
 # v0.11.2
 **2018-Mar-05**
 
