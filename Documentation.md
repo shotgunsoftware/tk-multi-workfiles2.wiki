@@ -83,6 +83,16 @@ maya_shot_work:
     definition: '@shot_root/work/maya/{name}.v{version}.{maya_extension}'
     root_name: 'primary'
 ```
+## Step filtering
+
+When retrieving Tasks, the amount of data retrieved from Shotgun can be reduced with Pipeline Step
+filtering.
+
+<center>
+<img src='images/step_filter.png' class='drop-shadow'>
+</center>
+
+
 ## Deferred queries
 
 For better performances, building the Entities tree can be broken into two step queries:
