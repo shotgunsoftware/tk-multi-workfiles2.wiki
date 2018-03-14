@@ -83,6 +83,41 @@ maya_shot_work:
     definition: '@shot_root/work/maya/{name}.v{version}.{maya_extension}'
     root_name: 'primary'
 ```
+## Deferred queries
+
+For better performances, building the Entities tree can be broken into two step queries:
+- A first query is used to retrieve records from Shotgun and populate the top of the tree.
+- A second query is used to retrieve children as the user expand the tree.
+
+With the following settings, Assets and Shots would be retrieved from Shotgun when the app
+is started. And then Tasks linked to a particular Asset or Shot would only be retrieved when this
+Asset or Shot is selected or expanded in the tree view.
+
+```
+  entities:
+  - caption: Assets
+    entity_type: Asset
+    hierarchy: [sg_asset_type, code]
+    filters:
+    sub_hierarchy:
+      entity_type: Task
+      filters:
+      link_field: entity
+      hierarchy: [step]
+  - caption: Shots
+    entity_type: Shot
+    filters:
+    hierarchy: [sg_sequence, code]
+    sub_hierarchy:
+      entity_type: Task
+      filters:
+      link_field: entity
+      hierarchy: [step]
+```
+<center>
+<img src='images/entity_tree_view.png ' class='drop-shadow'>
+</center>
+
 
 ## Known Issues
 
