@@ -115,7 +115,7 @@ Asset or Shot is selected or expanded in the tree view.
       hierarchy: [step]
 ```
 <center>
-<img src='images/entity_tree_view.png' class='drop-shadow' height="152" width="200">
+<img src='images/entity_tree_view.png' class='drop-shadow'>
 </center>
 
 
