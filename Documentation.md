@@ -85,8 +85,17 @@ maya_shot_work:
 ```
 ## Step filtering
 
-When retrieving Tasks, the amount of data retrieved from Shotgun can be reduced with Pipeline Step
-filtering.
+When retrieving Tasks, and if `step` is included in the hierarchy, the amount of data retrieved from Shotgun can be reduced with Pipeline Step filtering: only Tasks linked to the selected list of Steps will be retrieved.
+
+The list of Steps displayed in a tab is controlled with the `step_filter_on` setting. The example below defines a tab displaying Tasks for Shots:
+```
+  - caption: Shots Tasks
+    entity_type: Task
+    step_filter_on: Shot
+    filters:
+    - [entity, type_is, Shot]
+    hierarchy: [entity.Shot.sg_sequence, entity, step, content]
+```
 
 <center>
 <img src='images/step_filter.png' class='drop-shadow'>
