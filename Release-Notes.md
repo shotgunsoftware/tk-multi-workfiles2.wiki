@@ -6,44 +6,6 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.11.3
 **2018-Mar-05**
 
-Fixed for some step filtering refresh problems.
-
-*Details*
-
-- In non deferred mode, the entity tree is immediately refreshed when changing the step filtering, if some data was previously cached for this filtering.
-- A spinner widget is now displayed on top of the entity tree view when refreshing data from Shotgun.
-- In deferred mode, the file browser tab now correctly mentions "No Task found" instead of "Retrieving Tasks..." if no Task could be retrieved from Shotgun for the given step filtering.
-
-# v0.11.2
-**2018-Mar-05**
-
-Fixed step filtering problems and styling in 3ds.
-
-*Details*
-- Fixed a UI refresh problem in 3ds 2016 when the step filters were changed.
-- Fixed "Select all" and "Select none" buttons styling in 3ds 2018.
-- Fixed a problem where part of the current step filtering could be lost depending on the order of the user actions.
- 
-
-# v0.11.1
-**2018-Feb-26**
-
-Fixed problems introduced with step filtering or deferred queries.
-
-*Details*
-
-- The styling for the "Select all" and "Select none" step filtering buttons has been fixed.
-- The list of files is now correctly refreshed when the step filtering is changed.
-- The Entity tree expansion is now correctly maintained when the tree is refreshed.
-- Some internal problems which could lead to crashes have been fixed.
-- Default settings for this app were changed to not introduce compatibility problems when using old configs.
-
-Please note that tk-framework-shotgunutils v5.3.5 or higher is now required for this app.
-
-
-# v0.11.0
-**2018-Feb-08**
-
 Improved performances: Step filtering for Tasks and deferred queries.
 
 *Details*
@@ -51,7 +13,7 @@ Improved performances: Step filtering for Tasks and deferred queries.
 It is now possible to reduce the amount of data which is fetched from Shotgun for Tasks by only retrieving Tasks for a given set of pipeline Steps. Step filtering is controlled by a small piece of UI under Entity tabs, is saved 
 in user settings when closing the application, and restored when opening it.
 
-A new `sub_hierarchy` setting is now available to run two steps queries, the second query being deferred until the point fetching children from Shotgun is really needed, typically as the user expand the tree view. This can allow to greatly improve performances by not systematically fetching a huge amount of data from Shotgun when the application is started. It must contain the following keys:
+A new `sub_hierarchy` setting is now available to run two steps queries, the second query being deferred until fetching children from Shotgun is really needed, typically as the user expand the tree view. This can allow to greatly improve performances by not systematically fetching a huge amount of data from Shotgun when the application is started. It must contain the following keys:
   - `entity_type`: the target Entity type for the deferred query.
   - `filters`: some optional filters to use for the deferred query.
   - `link_field`: the Shotgun field name to use to run the deferred query for a given Entity retrieved from the primary query.
@@ -70,8 +32,6 @@ For example, retrieving Shots grouped by Sequences and deferring Tasks retrieval
             hierarchy: [step]
 ```
 
-From now on, default settings for the application leverage deferred queries for Asset and Shot Tasks.
-
 An additional optional `step_filter_on` is now available when not using deferred queries and retrieving Tasks, allowing to only display in the UI pipeline Steps linked to a particular Entity type. For example, when retrieving Tasks for Assets with classic queries:
 ```
   - caption: Assets Tasks
@@ -81,6 +41,8 @@ An additional optional `step_filter_on` is now available when not using deferred
     - [entity, type_is, Asset]
     hierarchy: [entity.Asset.sg_asset_type, entity, step, content]
 ```
+
+Please note that tk-framework-shotgunutils v5.3.5 or higher is now required for this app.
 
 # v0.10.0
 **2017-Dec-22**
