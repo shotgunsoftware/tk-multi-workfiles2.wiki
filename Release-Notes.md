@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.11.4
+**2018-Mar-25**
+
+Fix for deferred mode hanging.
+
+*Details*
+
+Fix a problem with a deferred setup where expanding items in the tree view could trigger lot of unnecessary requests to Shotgun, causing the app to hang.
+
 # v0.11.3
 **2018-Mar-05**
 
