@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.11.5
+**2018-May-08**
+
+Fix for new file action hanging.
+
+*Details*
+
+Fixes a bug where workfiles2 would cause the whole DCC to hang when the user ran the new file action, and had a version folder in the work file template path.
+
 # v0.11.4
 **2018-Mar-25**
 
