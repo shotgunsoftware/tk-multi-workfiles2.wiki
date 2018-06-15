@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.11.6
+**2018-Jun-14**
+
+We now hide the "my tasks" checkbox in entity tree views when deferred queries are in use.
+
+*Details:*
+
+This feature didn't function properly when deferred queries are used, so it's no longer shown when the app is configured to make use of them. This also hides that same checkbox when script-key authentication is in use and no Shotgun human user can be determined.
+
 # v0.11.5
 **2018-May-08**
 
