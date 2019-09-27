@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.11.13
+**2019-Sep-27**
+
+Bug fix, you can now use the `filter_publishes.py` and `filter_work_files.py` hooks to modify a file's display name in the UI. Previously if you modified an item's "name", it was ignored.
+
 # v0.11.12
 **2019-Sep-16**
 
