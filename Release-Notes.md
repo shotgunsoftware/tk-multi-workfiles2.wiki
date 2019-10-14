@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.11.14
+**2019-Oct-14**
+
+Workfile2 will no longer be initialized if it's being run in an environment where there isn't a UI present.
+
 # v0.11.13
 **2019-Sep-27**
 
