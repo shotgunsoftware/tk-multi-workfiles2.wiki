@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.12.3
 **2020-Jul-09**
 
-Increases the maximum save version spinner value to `9999999`
+Increases the maximum save version spinner value to `9999999`.
 
 # v0.12.2
 **2020-Apr-02**
