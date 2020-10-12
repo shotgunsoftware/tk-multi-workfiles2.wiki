@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.12.5
+**2020-Oct-12**
+
+Added a change context dialog.
+
+**Details:**
+
+- A new context change dialog has been added, in which the user can select a task or entity and set the current engine context.
+- Support for Mari has been added, however it is intended that only the context change dialog will be used in Mari.
+- New `show_context_change`, `show_file_open`, and `show_file_save` app configurations options have been added so that the three different dialogs can be individually configured to show or not.
+
 # v0.12.4
 **2020-Oct-07**
 

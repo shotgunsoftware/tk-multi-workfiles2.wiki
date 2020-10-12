@@ -12,6 +12,8 @@ Alternatively, the user can also browse for a Shotgun entity using the entities 
 
 The set of tabs is entirely configurable through the `entities` settings in the environment files.
 
+You can disable/enable this dialog by setting the `show_file_open: true/false` in the app settings.
+
 ### Finding files
 
 <center>
@@ -48,6 +50,8 @@ You can narrow results in the any of the views by typing text. The search will m
 
 By default, the "File Save" dialog allows the user to save a file in the current context. The user will be prompted for a scene name, version number and an optional file extension, if available and the "Save" button will be greyed out. Only once the application has confirmed the next available version number for a scene name will the Save button at the bottom right be enabled.
 
+You can disable/enable this dialog by setting the `show_file_save: true/false` in the app settings.
+
 ### Saving in a different context
 
 <center>
@@ -83,6 +87,17 @@ maya_shot_work:
     definition: '@shot_root/work/maya/{name}.v{version}.{maya_extension}'
     root_name: 'primary'
 ```
+
+## Context Change dialog
+
+<center>
+<img src='images/change_context.png' class='drop-shadow'>
+</center>
+
+The context change dialog is similar to the open dialog except that it doesn't have a the right hand side for file browsing. You can select a task or entity and change your current engine context by pressing press the change context button.
+
+You can disable/enable this dialog by setting the `show_change_context: true/false` in the app settings.
+
 ## Step filtering
 
 When retrieving Tasks, and if `step` is included in the hierarchy, the amount of data retrieved from Shotgun can be reduced with Pipeline Step filtering: only Tasks linked to the selected list of Steps will be retrieved.
