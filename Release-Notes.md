@@ -3,6 +3,16 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.12.6
+**2020-Dec-8**
+
+Switches from using the support email alias to pointing to the support site. Does some cleanup
+
+**Details:**
+- Switched to using support_url from tk-core instead of the hard-coded email address. Also using TKMessageBox from tk-core to make sure hyperlinks are clickable and styled
+- Updated build_resources to use local PySide
+- Added core_api files to make sure testing is done with the local tk-core instead of the latest app_store version
+
 # v0.12.5
 **2020-Oct-12**
 
