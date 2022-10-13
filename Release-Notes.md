@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.13.2
+**2022-Oct-13**
+
+* Add checkbox option next to "All Versions" to indicate if references should be checked on file open
+* Formalizing Python 2.6 deprecation.
+* Fixing some rebranding loose ends.
+
 # v0.13.1
 **2021-Dec-1**
 
