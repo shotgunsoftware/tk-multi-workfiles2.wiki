@@ -3,6 +3,14 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.13.4
+**2023-Mar-06**
+
+* Improve sorting on workfiles versions
+* Apply search text filter on finished editing, instead of  each keystroke
+* * Update minimum qtwidgets framework to v2.10.6 for search widget update
+* Get the current system login as hook to allow for better user display on all platforms
+
 # v0.13.3
 **2023-Jan-05**
 
