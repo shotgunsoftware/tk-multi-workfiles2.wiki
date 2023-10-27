@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.14.0
+**2023-Oct-27**
+
+* Updates to the App UI.
+
+**Details**
+* Added view mode buttons to toggle between a grid and list view.
+* Added filter menu button to provide additional filtering capabilities.
+* Documentation link updates
+* Add support for Python 3.10
+
 # v0.13.6
 **2023-Jun-19**
 
