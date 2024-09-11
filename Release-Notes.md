@@ -6,6 +6,8 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.15.2
 **2024-Sep-9**
 
+New build resources
+
 # v0.15.1
 **2024-May-8**
 
